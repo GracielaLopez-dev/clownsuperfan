@@ -1,0 +1,84 @@
+/* Add filters: https://www.w3schools.com/cssref/css3_pr_filter.asp */
+/* Make your own favicon: https://favicon.io/ */
+
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  background-color: #141414;
+}
+.row1 {
+  height: 100%;
+  width: 35%;
+}
+.row2 {
+  height: 100%;
+  width: 30%;
+}
+
+.color1 {
+  background-color: #f34dbc;
+}
+.color2 {
+  background-color: #1fef0c;
+}
+
+/* build your layout */
+
+.column {
+  height: 100%;
+  width: calc(100% / 2);
+}
+
+/* control your content */
+img {
+  object-fit: contain;
+  max-height: 100%;
+  max-width: 100%;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    margin: 0;
+    display: block;
+  }
+  row1 {
+    height: 100%;
+    width: 35%;
+  }
+  .row2 {
+    height: 100%;
+    width: 30%;
+  }
+}
+img {
+  height: 100%;
+  width: 100%;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    margin: 0;
+    display: block;
+  }
+  .row1 {
+    height: 35%;
+    width: 100%;
+  }
+
+  .row2 {
+    height: 30%;
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 500px) {
+  body {
+    margin: 0;
+    display: block;
+  }
+  .color1 {
+    background-color: #f34dbc;
+  }
+  .color2 {
+    background-color: #1fef0c;
+  }
+}
