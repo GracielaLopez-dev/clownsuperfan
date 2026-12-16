@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Website</title>
+    <link rel="icon" type="image/icon.png" href="image/icon.png" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="images/db.ico" rel="icon" type="image/x-icon" />
+    <title>DB Practice Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="row1 color1">
+      <!-- Add the 'fly-forward' class to the image when the user clicks -->
+      <img src="image/lily (2).png" id="lily" onclick="changePicture()" />
+    </div>
+    <div class="row2 color2">
+      <!-- Change the image source when the user clicks -->
+      <img
+        src="image/clowntent3000.png"
+        id="clowntent"
+        onclick="changeJester()"
+      />
+    </div>
+    <div class="row1 color1">
+      <!-- Change the image source when the user clicks -->
+      <img src="image/In the tent.png" id="intent" onclick="changeTent()" />
+    </div>
+    <audio src="sound/Glitterclick.mp3" type="audio/mp3" id="glitter"></audio>
+    <audio src="sound/CircusClownMusic.mp3" type="audio/mp3" id="music"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
